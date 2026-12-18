@@ -47,3 +47,7 @@ The gate-to-source voltage is swept from 0 V to 5 V while maintaining a constant
 
 ## Author
 Ajay Nikil
+
+## Simulation Graph
+
+![NMOS Transfer Characteristics](nmos-transfer-characteristics.png)
