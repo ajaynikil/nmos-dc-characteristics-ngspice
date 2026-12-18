@@ -1,0 +1,15 @@
+* First NMOS DC Characteristic Simulation
+
+VDS D 0 DC 5
+VGS G 0 DC 0
+
+M1 D G 0 0 NMOS W=10u L=1u
+
+.model NMOS NMOS (LEVEL=1 VTO=1 KP=100u LAMBDA=0.02)
+
+.control
+dc VGS 0 5 0.1
+plot -i(VDS)
+.endc
+
+.end
